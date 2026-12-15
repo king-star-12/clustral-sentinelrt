@@ -1,4 +1,7 @@
 # Architecture
+
+![Clustral SentinelRT architecture](architecture.png)
+
 ```
  QNX 8.0 guest (QEMU)                              Host (Ubuntu x86-64)
  ┌──────────────────────────────┐   JSON Lines    ┌─────────────────────────────────────────┐
