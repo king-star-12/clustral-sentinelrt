@@ -1,0 +1,6 @@
+sentinel.db
+.venv
+.run
+evidence
+qnx/sensor_agent/build
+__pycache__

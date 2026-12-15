@@ -1,0 +1,20 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.run/
+*.db
+*.sqlite*
+qnx/sensor_agent/build/
+# QNX proprietary material must never be committed
+*.qnx-license
+*.lic
+**/qnx*/license/
+*.pem
+*.key
+id_*
+*.img
+*.ifs
+*.qcow2

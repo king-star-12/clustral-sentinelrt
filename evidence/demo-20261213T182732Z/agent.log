@@ -1,0 +1,18 @@
+[2026-12-13T18:26:17Z] OS: Linux 6.18.44-fc-v1607 #1 SMP PREEMPT_DYNAMIC @0 x86_64
+[2026-12-13T18:26:17Z] SentinelRT agent start device=ROBOT-007 scenario=critical target=127.0.0.1:9009 interval=500ms (SYNTHETIC DATA)
+[2026-12-13T18:26:17Z] publisher: connected to 127.0.0.1:9009 (buffered=1)
+[2026-12-13T18:26:42Z] LOCAL EVENT seq=50 kind=baseline_deviation sensor=vibration_mm_s value=5.288 limit=4.494 baseline mean=4.494 std=0.100 z=7.9
+[2026-12-13T18:26:45Z] LOCAL EVENT seq=56 kind=baseline_deviation sensor=current_a value=8.513 limit=8.000 baseline mean=8.000 std=0.080 z=6.4
+[2026-12-13T18:26:54Z] LOCAL EVENT seq=73 kind=threshold_warn sensor=vibration_mm_s value=7.427 limit=7.000 warn threshold exceeded for 3 samples
+[2026-12-13T18:26:54Z] LOCAL EVENT seq=73 kind=baseline_deviation sensor=temperature_c value=61.939 limit=60.029 baseline mean=60.029 std=0.200 z=9.5
+[2026-12-13T18:27:00Z] LOCAL EVENT seq=85 kind=baseline_deviation sensor=rpm value=1441.422 limit=1459.954 baseline mean=1459.954 std=3.000 z=6.2
+[2026-12-13T18:27:03Z] LOCAL EVENT seq=91 kind=threshold_warn sensor=current_a value=11.145 limit=11.000 warn threshold exceeded for 3 samples
+[2026-12-13T18:27:07Z] LOCAL EVENT seq=100 kind=baseline_deviation sensor=encoder_deviation value=0.072 limit=0.039 baseline mean=0.039 std=0.004 z=8.3
+[2026-12-13T18:27:12Z] LOCAL EVENT seq=110 kind=rate_of_change sensor=temperature_c value=3.095 limit=3.000 change 3.095 over 10 samples
+[2026-12-13T18:27:15Z] LOCAL EVENT seq=115 kind=threshold_critical sensor=vibration_mm_s value=11.127 limit=11.000 critical threshold crossed
+[2026-12-13T18:27:15Z] LOCAL EVENT seq=115 kind=protective_action_simulated sensor=vibration_mm_s value=11.127 limit=11.000 SIMULATION ONLY: demo response recorded; no hardware actuated
+[2026-12-13T18:27:19Z] LOCAL EVENT seq=123 kind=threshold_warn sensor=temperature_c value=75.902 limit=75.000 warn threshold exceeded for 3 samples
+[2026-12-13T18:27:19Z] LOCAL EVENT seq=124 kind=threshold_warn sensor=encoder_deviation value=0.127 limit=0.120 warn threshold exceeded for 3 samples
+[2026-12-13T18:27:24Z] LOCAL EVENT seq=134 kind=threshold_critical sensor=current_a value=15.065 limit=15.000 critical threshold crossed
+[2026-12-13T18:27:26Z] LOCAL EVENT seq=137 kind=rate_of_change sensor=encoder_deviation value=0.035 limit=0.030 change 0.035 over 10 samples
+[2026-12-13T18:27:28Z] LOCAL EVENT seq=141 kind=rate_of_change sensor=encoder_deviation value=0.034 limit=0.030 change 0.034 over 10 samples

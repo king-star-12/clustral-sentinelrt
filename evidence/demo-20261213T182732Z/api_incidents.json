@@ -1,0 +1,1 @@
+[{"id":"INC-0001","device_id":"ROBOT-007","status":"open","severity":"critical","first_detected_at":"2026-12-13T18:26:42Z","last_anomaly_at":"2026-12-13T18:27:28Z","first_epoch":1797186402.0,"last_epoch":1797186448.0,"review_state":"pending","review_note":"","anomaly_count":29}]

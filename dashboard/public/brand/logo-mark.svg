@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Clustral AI">
+  <title>Clustral AI</title>
+  <defs>
+    <linearGradient id="cl-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="cl-sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <linearGradient id="cl-ember" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <radialGradient id="cl-bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fbfaf3"/>
+    </radialGradient>
+  </defs>
+
+  <!-- rounded square plate -->
+  <rect width="256" height="256" rx="56" ry="56" fill="url(#cl-bg)"/>
+  <rect x="0.5" y="0.5" width="255" height="255" rx="55.5" ry="55.5" fill="none" stroke="#0f172a" stroke-opacity="0.06"/>
+
+  <!-- connecting graph -->
+  <g stroke="#0f172a" stroke-opacity="0.32" stroke-width="3" stroke-linecap="round">
+    <line x1="92"  y1="140" x2="172" y2="92"/>
+    <line x1="92"  y1="140" x2="180" y2="172"/>
+    <line x1="172" y1="92"  x2="180" y2="172"/>
+  </g>
+
+  <!-- nodes (drawn after lines so they sit on top) -->
+  <circle cx="92"  cy="140" r="32" fill="url(#cl-leaf)"/>
+  <circle cx="172" cy="92"  r="22" fill="url(#cl-sun)"/>
+  <circle cx="180" cy="172" r="26" fill="url(#cl-ember)"/>
+
+  <!-- subtle highlights -->
+  <circle cx="84"  cy="132" r="9"  fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="167" cy="86"  r="6"  fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="174" cy="166" r="7"  fill="#ffffff" fill-opacity="0.35"/>
+</svg>

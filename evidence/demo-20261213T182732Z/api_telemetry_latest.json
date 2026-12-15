@@ -1,0 +1,1 @@
+[{"device_id":"ROBOT-007","run_id":1797186377,"sequence":148,"ts":"2026-12-13T18:27:31Z","mono_ms":614142,"vibration_mm_s":13.693,"temperature_c":85.94,"current_a":16.281,"encoder_deviation":0.2147,"rpm":1381.0,"power_w":284.91,"sensor_valid":1,"health":"fault","scenario":"critical","synthetic":1,"missed_deadlines":0,"stale_ts":0}]

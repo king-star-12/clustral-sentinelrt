@@ -1,0 +1,10 @@
+[project]
+name = "clustral-sentinelrt"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn[standard]", "pydantic>=2"]
+[project.optional-dependencies]
+test = ["pytest", "httpx"]
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "tests"]
+markers = ["qnx: requires a live QNX 8.0 target or the QNX toolchain (skipped otherwise)", "hostdev: runs the Linux HOSTDEV fallback binary (NOT QNX evidence)"]

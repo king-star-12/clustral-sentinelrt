@@ -1,0 +1,1 @@
+{"backend":"ok","time_utc":"2026-12-13T18:27:32Z","qnx_target":{"tcp_clients":1,"devices_connected":1,"note":"reflects the agent's TCP link, independent of backend health"},"ai_service":{"mode":"rule_based","status":"ok"},"counts":{"telemetry":149,"anomalies":29,"incidents":1,"events":15,"quarantine":0,"gaps":0}}
