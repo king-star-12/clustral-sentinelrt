@@ -24,3 +24,7 @@ Scenarios: `normal`, `degrading`, `critical` (`--scenario`). Outage demo: stop t
 ## Layout
 `qnx/sensor_agent` C agent · `backend/app` FastAPI+SQLite · `dashboard/public` static UI · `docs/` · `scripts/` · `evidence/` · `environment/`
 Do not commit QNX SDK, images or license material (see .gitignore).
+
+## Architecture
+
+![Architecture](docs/architecture.png)

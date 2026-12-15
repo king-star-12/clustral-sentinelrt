@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter,Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8z" fill="#0f172a"/></marker>
+<style>.t{font-size:15px;fill:#0f172a}.h{font-size:17px;font-weight:700;fill:#0f172a}.s{font-size:12.5px;fill:#475569}.b{fill:#fff;stroke:#0f172a;stroke-width:1.5;rx:10}.z{fill:none;stroke-width:2;stroke-dasharray:7 5;rx:16}</style></defs>
+<rect width="1200" height="640" fill="#fbfaf3"/>
+<text x="30" y="40" class="h" style="font-size:24px">Clustral SentinelRT — architecture</text>
+<text x="30" y="62" class="s">Synthetic data only · AI output = hypotheses, never hardware control</text>
+<rect x="30" y="85" width="370" height="400" class="z" stroke="#16a34a"/>
+<text x="46" y="110" class="h" fill="#16a34a">QNX 8.0 guest (QEMU + KVM, Azure VM)</text>
+<rect x="55" y="130" width="320" height="52" class="b"/><text x="70" y="153" class="t">Sensor thread (SCHED_FIFO 20)</text><text x="70" y="171" class="s">synthetic motor telemetry, 3 scenarios</text>
+<rect x="55" y="205" width="320" height="52" class="b"/><text x="70" y="228" class="t">Monitor thread (18)</text><text x="70" y="246" class="s">local thresholds → local events</text>
+<rect x="55" y="280" width="320" height="52" class="b"/><text x="70" y="303" class="t">Bounded queue (drop-oldest)</text><text x="70" y="321" class="s">buffers during outage, seq numbers</text>
+<rect x="55" y="355" width="320" height="52" class="b"/><text x="70" y="378" class="t">Publisher thread (10)</text><text x="70" y="396" class="s">JSON Lines / TCP, reconnect + backoff</text>
+<rect x="55" y="425" width="320" height="44" class="b"/><text x="70" y="452" class="t">Watchdog thread (25)</text>
+<path d="M215 182V205M215 257V280M215 332V355" stroke="#0f172a" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="470" y="85" width="400" height="400" class="z" stroke="#0f172a"/>
+<text x="486" y="110" class="h">Host backend (FastAPI + SQLite)</text>
+<rect x="495" y="130" width="350" height="48" class="b"/><text x="510" y="152" class="t">TCP ingest :9009</text><text x="510" y="169" class="s">validate · quarantine · sequence-gap tracking</text>
+<rect x="495" y="198" width="350" height="48" class="b"/><text x="510" y="220" class="t">Anomaly detection</text><text x="510" y="237" class="s">threshold · baseline 6σ · rate · persistence</text>
+<rect x="495" y="266" width="350" height="48" class="b"/><text x="510" y="288" class="t">Incident correlation (120 s window)</text>
+<rect x="495" y="334" width="350" height="48" class="b"/><text x="510" y="356" class="t">Investigation + risk engine</text><text x="510" y="373" class="s">ranked hypotheses · trend projection</text>
+<rect x="495" y="402" width="350" height="48" class="b"/><text x="510" y="424" class="t">Reports + REST API</text><text x="510" y="441" class="s">token-protected (HTTP Basic)</text>
+<path d="M670 178V198M670 246V266M670 314V334M670 382V402" stroke="#0f172a" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M375 381H435V154H495" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="385" y="275" class="s" transform="rotate(-90 385 275)">telemetry (TCP)</text>
+<rect x="930" y="170" width="240" height="120" class="b"/><text x="948" y="200" class="h">Dashboard</text><text x="948" y="222" class="s">Clustral AI theme (light/dark)</text><text x="948" y="240" class="s">live readings · incidents · reports</text>
+<path d="M845 426H900V250H930" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="930" y="330" width="240" height="120" class="b"/><text x="948" y="360" class="h">Azure Container App</text><text x="948" y="382" class="s">public URL · Linux stand-in feeder</text><text x="948" y="400" class="s">(labelled; not QNX)</text>
+<path d="M1050 290V330" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="30" y="530" class="h">Resilience path</text>
+<text x="30" y="553" class="s">Backend down → agent keeps monitoring locally, queue buffers (dropped=0 in test) → reconnect delivers backlog.</text>
+<text x="30" y="573" class="s">Measured on QNX: 483 samples, 1 sample lost at the cut (seq 168), reported as a gap — loss is detected, not prevented (no app-level ACK).</text>
+<text x="30" y="600" class="s">Safety: AI has no write path to actuators. Data synthetic. Not certified, not hard-real-time claimed.</text>
+</svg>
